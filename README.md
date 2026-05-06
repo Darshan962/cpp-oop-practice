@@ -42,20 +42,20 @@ g++ -g vec.cpp -o vec
 
 Technologies Used
 
-* C++
-* Makefile
-* Object-Oriented Programming
+C++
+Makefile
+Object-Oriented Programming
 
 Concepts Demonstrated
 
-* Classes
-* Constructors
-* Destructors
-* Encapsulation
-* Dynamic memory
-* Copy constructors
-* Operator overloading
-* Compilation with Makefile
+- Classes
+- Constructors
+- Destructors
+- Encapsulation
+- Dynamic memory
+- Copy constructors
+- Operator overloading
+- Compilation with Makefile
 
 Academic Integrity Note
 
