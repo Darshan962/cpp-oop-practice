@@ -31,3 +31,32 @@ Demonstrates:
 cd bank-account
 make
 ./main
+
+Clean compiled files:
+make clean
+
+Vector Copy Constructor Program
+cd vector-copy-constructor
+g++ -g vec.cpp -o vec
+./vec
+
+Technologies Used
+
+* C++
+* Makefile
+* Object-Oriented Programming
+
+Concepts Demonstrated
+
+* Classes
+* Constructors
+* Destructors
+* Encapsulation
+* Dynamic memory
+* Copy constructors
+* Operator overloading
+* Compilation with Makefile
+
+Academic Integrity Note
+
+This repository is shared for portfolio and educational purposes.
