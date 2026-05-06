@@ -32,21 +32,21 @@ cd bank-account
 make
 ./main
 
-Clean compiled files:
+### Clean compiled files:
 make clean
 
-Vector Copy Constructor Program
+### Vector Copy Constructor Program
 cd vector-copy-constructor
 g++ -g vec.cpp -o vec
 ./vec
 
-Technologies Used
+## Technologies Used
 
 C++
 Makefile
 Object-Oriented Programming
 
-Concepts Demonstrated
+## Concepts Demonstrated
 
 - Classes
 - Constructors
